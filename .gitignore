@@ -1,7 +1,7 @@
 python/__pycache__/
 *.pyc
 .vscode
-
+writing_rules.txt
 # Prerequisites
 *.d
 
